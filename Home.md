@@ -53,7 +53,26 @@ After which all the modules will be included in the appropriate objects, in the 
 
 If you need different behaviour for a certain model, you can override an enhancements' behaviour by overriding methods in the appropriate location (e.g. the model or controller).
 
-# Blocks
+# Existing blocks
+Models have been highly standardized, but the behaviour can be changed by overriding certain methods.
+
+## Models
+| Method name                  | Type  |  Description                                                         |
+|------------------------------|-------|----------------------------------------------------------------------|
+| ::default_collection_display | Hash  | Sets the default way a collection should be rendered        |
+
+
+## Controllers
+Controllers have been highly standardized, but the behaviour can be changed by overriding certain methods.
+
+| Method name             | Type  |  Description                                                         |
+|-------------------------|-------|----------------------------------------------------------------------|
+| #serializer_params      | Hash  | Object given to the serializers (e.g. hash with current_user)        |
+| #<action_name>_includes | Array | List of property names to include with a #action_name response       |
+| #preview_includes       | Array | List of property names to include from the members of the collection |
+
+
+# New Blocks
 ## Actions
 Though not to be confused with [controller actions](https://guides.rubyonrails.org/action_controller_overview.html#methods-and-actions) directly, Actions can be seen as an abstraction of these. Actions give interaction capabilities to the system and [encapsulate everything that a client needs to fulfil it](https://en.wikipedia.org/wiki/HATEOAS), this includes the url and HTTP method, a name, a form, a policy, conditions, the result, the status, etc. The base of the actions are [schema:Action](https://schema.org/Action) with some additions like a form.
 
@@ -115,15 +134,6 @@ A form has three elements; fields, associations, and groups. In addition, form-s
 
 ## Policies
 LinkedRails integrates the the [pundit](https://github.com/varvet/pundit) gem to define resource policies.
-
-## Controllers
-Controllers have been highly standardized, but the behaviour can be changed by overriding certain methods.
-
-| Method name            | Type  |  Description                                                         |
-|------------------------|-------|----------------------------------------------------------------------|
-| serializer_params      | Hash  | Object given to the serializers (e.g. hash with current_user)        |
-| <action_name>_includes | Array | List of property names to include with a #action_name response       |
-| preview_includes       | Array | List of property names to include from the members of the collection |
 
 # Enabling
 To enable include the following in the Rails base objects
