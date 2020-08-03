@@ -59,7 +59,7 @@ A lot of standardization went into existing blocks, some features can be enabled
 ## Models
 ### DSL
 | Enhancement | DSL keyword     | Description                                                 |
-|-------------------------------|-------------------------------------------------------------|
+|-------------|-----------------|-------------------------------------------------------------|
 | Base        | enhance         | Enables an enhancement for the model and associated objects |
 | Base        | with_collection | Adds a LinkedRails::Collection on the given association     |
 | Tableable   | with_columns    | Define multiple column sets for a model (e.g. `default`)    |
