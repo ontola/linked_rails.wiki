@@ -54,17 +54,23 @@ After which all the modules will be included in the appropriate objects, in the 
 If you need different behaviour for a certain model, you can override an enhancements' behaviour by overriding methods in the appropriate location (e.g. the model or controller).
 
 # Existing blocks
-Models have been highly standardized, but the behaviour can be changed by overriding certain methods.
+A lot of standardization went into existing blocks, some features can be enabled and configured via a DSL, otherbehaviour can be changed by overriding corresponding methods.
 
 ## Models
+### DSL
+| Enhancement | DSL keyword     | Description                                                 |
+|-------------------------------|-------------------------------------------------------------|
+| Base        | enhance         | Enables an enhancement for the model and associated objects |
+| Base        | with_collection | Adds a LinkedRails::Collection on the given association     |
+| Tableable   | with_columns    | Define multiple column sets for a model (e.g. `default`)    |
+
+### Overrides
 | Method name                  | Type  |  Description                                                         |
 |------------------------------|-------|----------------------------------------------------------------------|
-| ::default_collection_display | Hash  | Sets the default way a collection should be rendered        |
-
+| ::default_collection_display | Hash  | Sets the default way a collection should be rendered                 |
 
 ## Controllers
-Controllers have been highly standardized, but the behaviour can be changed by overriding certain methods.
-
+### Overrides
 | Method name             | Type  |  Description                                                         |
 |-------------------------|-------|----------------------------------------------------------------------|
 | #serializer_params      | Hash  | Object given to the serializers (e.g. hash with current_user)        |
