@@ -121,7 +121,7 @@ Controllers have been highly standardized, but the behaviour can be changed by o
 
 | Method name            | Type  |  Description                                                         |
 |------------------------|-------|----------------------------------------------------------------------|
-| serializer_params      | Hash  | Object given to the serializers                                      |
+| serializer_params      | Hash  | Object given to the serializers (e.g. hash with current_user)        |
 | <action_name>_includes | Array | List of property names to include with a #action_name response       |
 | preview_includes       | Array | List of property names to include from the members of the collection |
 
