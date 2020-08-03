@@ -116,6 +116,15 @@ A form has three elements; fields, associations, and groups. In addition, form-s
 ## Policies
 LinkedRails integrates the the [pundit](https://github.com/varvet/pundit) gem to define resource policies.
 
+## Controllers
+Controllers have been highly standardized, but the behaviour can be changed by overriding certain methods.
+
+| Method name            | Type  |  Description                                                         |
+|------------------------|-------|----------------------------------------------------------------------|
+| serializer_params      | Hash  | Object given to the serializers                                      |
+| <action_name>_includes | Array | List of property names to include with a #action_name response       |
+| preview_includes       | Array | List of property names to include from the members of the collection |
+
 # Enabling
 To enable include the following in the Rails base objects
 
