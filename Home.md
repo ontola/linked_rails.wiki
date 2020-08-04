@@ -138,6 +138,11 @@ Note that each model can have a default form (`ModelNameForm`), but isn't limite
 
 A form has three elements; fields, associations, and groups. In addition, form-specific information can be added like the input type. LinkedRails will automatically try to take extra information from the object passed to the form.
 
+### Overrides
+| Method name                  | Type  |  Description                                                         |
+|------------------------------|-------|----------------------------------------------------------------------|
+| ::model_class                | Class | Set the class to use with this form (needed for custom forms)        |
+
 ## Policies
 LinkedRails integrates the the [pundit](https://github.com/varvet/pundit) gem to define resource policies.
 
