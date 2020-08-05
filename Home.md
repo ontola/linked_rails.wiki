@@ -99,6 +99,16 @@ class BlogPostActionsList < ApplicationActionList
 end
 ```
 
+### has_action options
+| Option      | Type          | Description                                 |
+|-------------|---------------|---------------------------------------------|
+| type        | IRI           | The rdf:type of the action.                 |
+| http_method | #to_s         | The http method to fulfil the action with.  |
+| policy      | symbol        | The method on the policy to call.           |
+| image       | string \| IRI | The icon of the action                      |
+| object      | resource      | The object to pre-fill the form with.       |
+
+
 ## Forms
 Due to user-experience requirements there is often a difference between what data you store and how entering that data is presented to the user. Often forms don't show all fields or they've been broken into multiple pages. LinkedRails includes a DSL to declare powerful (reusable) forms.
 
