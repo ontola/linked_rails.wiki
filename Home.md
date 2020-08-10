@@ -164,7 +164,16 @@ Conditions are implemented via attribute conditions `check_foo`
 | permit_attributes            | Symbol[], conditions hash | Controls attribute permissions                        |
 | permit_nested_attributes     | Symbol[], conditions hash | Controls nested attribute permissions                 |
 
-The attribute conditions hash can be used to set conditions on whether the given attributes will be permitted. Given options will be called as instance methods on the policy formatted as `"check_#{condition_name}"` and retrieve the hash value as an argument.
+#### attribute conditions
+The attribute conditions hash can be used to set conditions on whether the given attributes will be permitted. Given options will be called as instance methods on the policy formatted as `"check_#{condition_name}"` and retrieve the hash value as an argument. 
+
+The following conditions are built-in
+
+| Method name                  | Type                  |  Description                                             |
+|------------------------------|-----------------------|----------------------------------------------------------|
+| new_record                   | boolean               | Checks if the record new status equals the given boolean |
+| has_properties               | { attr_key: boolean } | Checks if the record has the given attributes    |
+| has_values                   | { attr_key: value } | Checks if the record conforms to the given attributes    |
 
 ### Overrides
 | Method name                  | Type  |  Description                                                           |
