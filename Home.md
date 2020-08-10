@@ -156,6 +156,22 @@ A form has three elements; fields, associations, and groups. In addition, form-s
 ## Policies
 LinkedRails integrates the the [pundit](https://github.com/varvet/pundit) gem to define resource policies.
 
+Conditions are implemented via attribute conditions `check_foo`
+
+### DSL
+| Method name                  | Type                      |  Description                                          |
+|------------------------------|---------------------------|-------------------------------------------------------|
+| permit_attributes            | Symbol[], conditions hash | Controls attribute permissions                        |
+| permit_nested_attributes     | Symbol[], conditions hash | Controls nested attribute permissions                 |
+
+The attribute conditions hash can be used to set conditions on whether the given attributes will be permitted. Given options will be called as instance methods on the policy formatted as `"check_#{condition_name}"` and retrieve the hash value as an argument.
+
+### Overrides
+| Method name                  | Type  |  Description                                                           |
+|------------------------------|-------|------------------------------------------------------------------------|
+| #index_children?             | bool  | Whether the children can be shown in collections, called on the parent |
+| #<action_name>?              | bool  | Controls if the given action is allowed                                |
+
 # Enabling
 To enable include the following in the Rails base objects
 
