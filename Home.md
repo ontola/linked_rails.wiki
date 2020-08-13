@@ -164,6 +164,8 @@ Conditions are implemented via attribute conditions `check_foo`
 | permit_attributes            | Symbol[], conditions hash | Controls attribute permissions                        |
 | permit_nested_attributes     | Symbol[], conditions hash | Controls nested attribute permissions                 |
 
+Don't forget to add [`accepts_nested_attributes_for`](https://api.rubyonrails.org/classes/ActiveRecord/NestedAttributes/ClassMethods.html#method-i-accepts_nested_attributes_for) in your model as well.
+
 #### attribute conditions
 The attribute conditions hash can be used to set conditions on whether the given attributes will be permitted. Given options will be called as instance methods on the policy formatted as `"check_#{condition_name}"` and retrieve the hash value as an argument. 
 
