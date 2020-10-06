@@ -100,8 +100,8 @@ end
 ```
 
 ### has_action options
-| Option        | Type          | Description                                 |
-|---------------|---------------|---------------------------------------------|
+| Option        | Type          | Description                                   |
+|---------------|---------------|-----------------------------------------------|
 | `type`          | IRI           | The rdf:type of the action.                 |
 | `collection`    | boolean       | Set to true to define it on the collection (e.g. `:new`) or false for individual resources (e.g. `:edit`) |
 | `http_method`   | #to_s         | The http method to fulfil the action with.  |
@@ -109,6 +109,7 @@ end
 | `image`         | string \| IRI | The icon of the action                      |
 | `include_paths` | symbol[]      | Property path of the `object` to include (dexes branch) |
 | `object`        | resource      | The object to pre-fill the form with.       |
+| `url`           | IRI           | The url of the endpoint to send the request to. |
 
 
 ## Forms
