@@ -111,6 +111,7 @@ end
 | `object`            | resource      | The object to pre-fill the form with.           |
 | `url`               | IRI           | Changes the url of the endpoint to send the request to. |
 | `root_relative_iri` | IRI           | Changes the url of the action                           |
+| `form`              | Class < LinkedRails::Form | The form of the action              |
 
 ## Forms
 Due to user-experience requirements there is often a difference between what data you store and how entering that data is presented to the user. Often forms don't show all fields or they've been broken into multiple pages. LinkedRails includes a DSL to declare powerful (reusable) forms.
