@@ -157,7 +157,7 @@ A form has three elements; fields, associations, and groups. In addition, form-s
 |------------------------------|-------|----------------------------------------------------------------------|
 | ::model_class                | Class | Set the class to use with this form (needed for custom forms)        |
 
-### has_one options
+### `has_one`/`has_many` options
 | Method name                  | Type  |  Description                                                         |
 |------------------------------|-------|----------------------------------------------------------------------|
 | `form`                       | Class | Set the form to use for this association.                            |
